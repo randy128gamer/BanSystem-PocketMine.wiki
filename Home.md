@@ -1,3 +1,5 @@
+
+***
 Welcome to the BanSystem Wiki overview!
 
 ### Commands
@@ -5,4 +7,6 @@ Welcome to the BanSystem Wiki overview!
 
 ### Permissions
 
-1. Test
+
+
+### Time Formats
