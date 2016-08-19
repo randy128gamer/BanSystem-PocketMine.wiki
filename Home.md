@@ -4,3 +4,5 @@ Welcome to the BanSystem Wiki overview!
 
 
 ### Permissions
+
+1. Test
