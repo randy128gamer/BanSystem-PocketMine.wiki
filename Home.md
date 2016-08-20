@@ -70,7 +70,23 @@ Welcome to the BanSystem Wiki overview!
 </tr>
 <tr>
 <td>/unmute</td>
-<td>Allows the given player from sending public chat message.
+<td>Allows the given player from sending public chat message.</td>
+<td>bansystem.command.unmute</td>
+</tr>
+<tr>
+<td>/unmute-ip</td>
+<td>Allows the given IP address from sending chat message.</td>
+<td>bansystem.command.unmuteip</td>
+</tr>
+<tr>
+<td>/mutelist</td>
+<td>Views all the players muted from this server.</td>
+<td>bansystem.command.mutelist</td>
+</tr>
+<tr>
+<td>/block</td>
+<td>Prevents the given player from running server command.</td>
+<td>bansystem.command.block</td>
 </tr>
 </tbody>
 </table>
@@ -91,8 +107,9 @@ Welcome to the BanSystem Wiki overview!
 
 <table>
 <thead>
-<tr>Name</tr>
-<tr>Period</tr>
-<tr>Period</tr>
+<tr>
+<td>Name</td>
+<td>Period</td>
+</tr>
 </thead>
 </table>
