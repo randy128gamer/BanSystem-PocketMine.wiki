@@ -43,11 +43,16 @@ Welcome to the BanSystem Wiki overview!
 <td>Allows the given IP address from using this server.</td>
 <td>bansystem.command.pardonip</td>
 </tr>
+<tr>
+<td>/unban</td>
+<td>Allows the given player from using this server.</td>
+<td>bansystem.command.unban</td>
+</tr>
 </tbody>
 </table>
 
-### Permissions
+<h3>Permissions</h3>
 
 
 
-### Time Formats
+<h3>Time Formats</h3>
