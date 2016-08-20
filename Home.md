@@ -74,6 +74,7 @@ Welcome to the BanSystem Wiki overview!
 
 <h3>Permissions</h3>
 
+<table>
 <thead>
 <tr>
 <td>Name</td>
@@ -81,5 +82,6 @@ Welcome to the BanSystem Wiki overview!
 <td>Access</td>
 </tr>
 </thead>
+</table>
 
 <h3>Time Formats</h3>
