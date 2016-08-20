@@ -9,7 +9,6 @@ Welcome to the BanSystem Wiki overview!
 <tr>
 <td>Name</td>
 <td>Description</td>
-<td>Usage</td>
 <td>Permission</td>
 </tr>
 </thead>
@@ -17,8 +16,17 @@ Welcome to the BanSystem Wiki overview!
 <tr>
 <td>/ban</td>
 <td>Prevents the given player from using this server.</td>
-<td>/ban </td>
 <td>bansystem.command.ban</td>
+</tr>
+<tr>
+<td>/ban-ip</td>
+<td>Prevents the given IP address from using this server.</td>
+<td>bansystem.command.banip</td>
+</tr>
+<tr>
+<td>/tempban</td>
+<td>Temporarily prevents the given player from using this server.
+<td>bansystem.command.tempban</td>
 </tr>
 </tbody>
 </table>
