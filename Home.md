@@ -68,7 +68,10 @@ Welcome to the BanSystem Wiki overview!
 <td>Prevents the given player from sending public chat message.</td>
 <td>bansystem.command.muteip</td>
 </tr>
-
+<tr>
+<td>/unmute</td>
+<td>Allows the given player from sending public chat message.
+</tr>
 </tbody>
 </table>
 
@@ -85,3 +88,11 @@ Welcome to the BanSystem Wiki overview!
 </table>
 
 <h3>Time Formats</h3>
+
+<table>
+<thead>
+<tr>Name</tr>
+<tr>Period</tr>
+<tr>Period</tr>
+</thead>
+</table>
