@@ -88,6 +88,31 @@ Welcome to the BanSystem Wiki overview!
 <td>Prevents the given player from running server command.</td>
 <td>bansystem.command.block</td>
 </tr>
+<tr>
+<td>/block-ip</td>
+<td>Prevents the given IP address from running server command.</td>
+<td>bansystem.command.blockip</td>
+</tr>
+<tr>
+<td>/unblock</td>
+<td>Allows the given player from running server command.</td>
+<td>bansystem.command.unblock</td>
+</tr>
+<tr>
+<td>/unblock-ip</td>
+<td>Allows the given IP address from running server command.</td>
+<td>bansystem.command.unblockip</td>
+</tr>
+<tr>
+<td>/blocklist<td>
+<td>Views all the players blocked from this server.</td>
+<td>bansystem.command.blocklist</td>
+</tr>
+<tr>
+<td>/kick</td>
+<td>Removes the given player.</td>
+<td>bansystem.command.kick</td>
+</tr>
 </tbody>
 </table>
 
