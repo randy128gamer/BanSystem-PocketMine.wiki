@@ -48,6 +48,16 @@ Welcome to the BanSystem Wiki overview!
 <td>Allows the given player from using this server.</td>
 <td>bansystem.command.unban</td>
 </tr>
+<tr>
+<td>/unban-ip</td>
+<td>Allows the given player from using this server.</td>
+<td>bansystem.command.unbanip</td>
+</tr>
+<tr>
+<td>/banlist</td>
+<td>Views all the players banned from this server.</td>
+<td>bansystem.command.banlist</td>
+</tr>
 </tbody>
 </table>
 
