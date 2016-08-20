@@ -28,6 +28,21 @@ Welcome to the BanSystem Wiki overview!
 <td>Temporarily prevents the given player from using this server.
 <td>bansystem.command.tempban</td>
 </tr>
+<tr>
+<td>/tempban-ip</td>
+<td>Temporarily prevents the given IP address from using this server.</td>
+<td>bansystem.command.tempbanip</td>
+</tr>
+<tr>
+<td>/pardon</td>
+<td>Allows the given player from using this server.</td>
+<td>bansystem.command.pardon</td>
+</tr>
+<tr>
+<td>/pardon-ip</td>
+<td>Allows the given IP address from using this server.</td>
+<td>bansystem.command.pardonip</td>
+</tr>
 </tbody>
 </table>
 
