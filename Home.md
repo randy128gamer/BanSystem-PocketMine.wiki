@@ -58,11 +58,28 @@ Welcome to the BanSystem Wiki overview!
 <td>Views all the players banned from this server.</td>
 <td>bansystem.command.banlist</td>
 </tr>
+<tr>
+<td>/mute</td>
+<td>Prevents the given player from sending public chat message.</td>
+<td>bansystem.command.mute</td>
+</tr>
+<tr>
+<td>/mute-ip</td>
+<td>Prevents the given player from sending public chat message.</td>
+<td>bansystem.command.muteip</td>
+</tr>
+
 </tbody>
 </table>
 
 <h3>Permissions</h3>
 
-
+<thead>
+<tr>
+<td>Name</td>
+<td>Description</td>
+<td>Access</td>
+</tr>
+</thead>
 
 <h3>Time Formats</h3>
